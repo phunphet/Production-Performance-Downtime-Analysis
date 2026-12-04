@@ -26,6 +26,7 @@ Total Production Lots	252
 Total Downtime	1,425 minutes
 Total Downtime Events	25
 Average Downtime per Event	57 minutes
+Longest Downtime: 90 minutes
 
 4. Production Analysis
 
