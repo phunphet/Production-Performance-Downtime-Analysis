@@ -112,3 +112,7 @@ The dashboard includes:
 10. Project Objective
 
 This project demonstrates practical data analysis skills by transforming raw manufacturing data into meaningful insights that can support production quality monitoring and operational decision-making.
+
+## 11. Dashboard Preview
+
+![Production Performance Dashboard](IMG_0077.jpeg)
